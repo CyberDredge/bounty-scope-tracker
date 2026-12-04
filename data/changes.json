@@ -1,105 +1,97 @@
 {
- "generated_at": "2026-12-03T07:11:38.859385+00:00",
+ "generated_at": "2026-12-04T14:47:14.110046+00:00",
  "changes": [
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
+   "date": "2026-12-04T14:47:14.110046+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "Corporate Tools",
-   "handle": "corporatetools",
+   "program": "Klarna",
+   "handle": "klarna",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
+   "date": "2026-12-04T14:47:14.110046+00:00",
    "type": "new_program",
-   "platform": "hackerone",
-   "program": "Abercrombie & Fitch Bug Bounty",
-   "handle": "abercrombie_fitch_bbp",
+   "platform": "intigriti",
+   "program": "Allekabels",
+   "handle": "rpip/allekabels",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
+   "date": "2026-12-04T14:47:14.110046+00:00",
    "type": "new_program",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
+   "platform": "intigriti",
+   "program": "DataCamp",
+   "handle": "datacamp/datacamp",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Treasury Board of Canada Secretariat/Secr\u00e9tariat du Conseil du Tr\u00e9sor du Canada",
-   "handle": "tbs-sct",
-   "asset": "app.login-connexion.canada.ca",
+   "date": "2026-12-04T14:47:14.110046+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Kinepolis Group",
+   "handle": "kinepolis/website",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Treasury Board of Canada Secretariat/Secr\u00e9tariat du Conseil du Tr\u00e9sor du Canada",
-   "handle": "tbs-sct",
-   "asset": "app.migration.login-connexion.canada.ca",
+   "date": "2026-12-04T14:47:14.110046+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Bpost",
+   "handle": "bpost/dummy",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "DECATHLON",
-   "handle": "decathlon",
-   "asset": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca)/",
+   "date": "2026-12-04T12:47:51+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Dstny",
+   "handle": "dstny/dstnybugbounty",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "DECATHLON",
-   "handle": "decathlon",
-   "asset": "https://www.decathlon.(hu|ro|com.tr)/",
+   "date": "2026-12-04T11:45:25+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "W\u00e4rtsil\u00e4 Vulnerability Disclosure Program",
+   "handle": "wartsila/wartsila-vdp",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
+   "date": "2026-12-03T16:45:25+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "DigitalOcean",
+   "handle": "digitalocean/digitalocean",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-03T15:34:03.343000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "DECATHLON",
-   "handle": "decathlon",
-   "asset": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "Ripio",
+   "handle": "ripio",
+   "asset": "https://platform.ripio.com/",
+   "asset_type": "URL",
    "bounty": true
   },
   {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Uphold",
-   "handle": "Uphold/upholdcom",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Skoda Auto Bug Bounty Program",
-   "handle": "skodaauto/skodaautoprivatebugbountyprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-03T07:11:38.859385+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "NVIDIA Public Bug Bounty",
-   "handle": "nvidia/nvidiapublicbugbounty",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-03T15:32:58.406000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Ripio",
+   "handle": "ripio",
+   "asset": "platform.ripio.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
    "date": "2026-12-02T18:17:32.995000+00:00",
@@ -130,15 +122,6 @@
    "asset": "*.enerbank.com",
    "asset_type": "WILDCARD",
    "bounty": false
-  },
-  {
-   "date": "2026-12-02T09:36:49+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Axel Springer National Media & Tech",
-   "handle": "axelspringerse/nmt",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-02T08:44:31.048000+00:00",
@@ -311,24 +294,6 @@
    "bounty": true
   },
   {
-   "date": "2026-12-01T07:49:52+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dstny",
-   "handle": "dstny/dstnybugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-01T07:40:18+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Storebrand Responsible Disclosure",
-   "handle": "spp-storebrand/storebrand-rd",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-12-01T01:49:49.022000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -337,15 +302,6 @@
    "asset": "Fable 5.2",
    "asset_type": "AI_MODEL",
    "bounty": false
-  },
-  {
-   "date": "2026-11-30T22:29:45+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Hex Vulnerability Disclosure Program",
-   "handle": "hex/hex",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-30T19:00:09.472000+00:00",
@@ -2006,6 +1962,15 @@
    "asset": "marschina.com",
    "asset_type": "URL",
    "bounty": false
+  },
+  {
+   "date": "2026-11-09T14:57:35+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "KiloCode Vulnerability Disclosure Program",
+   "handle": "anacondainc/kilocodevulnerabilitydisclosureprogram",
+   "asset": null,
+   "asset_type": null
   },
   {
    "date": "2026-11-06T20:27:41.440000+00:00",
@@ -5984,6 +5949,46 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "g2-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gt-gw-cf-0.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gt-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gvt-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gvt-scf.euce1.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
