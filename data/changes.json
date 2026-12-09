@@ -1,144 +1,117 @@
 {
- "generated_at": "2026-12-08T18:17:56.713273+00:00",
+ "generated_at": "2026-12-09T20:52:20.839392+00:00",
  "changes": [
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Booking.com",
-   "handle": "bookingcom",
-   "asset": "cruises.booking.com",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "identity-dev.nba.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "MongoDB",
-   "handle": "mongodb",
-   "asset": "MongoDB IntelliJ Plugin",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "identity-ng.nba.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "*.acertandosuascontas.com.br",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "identity-ping.nba.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "*.seuladobom.com.br",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "identity-qa.nba.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "*.wageverify.com",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "identity-uat.nba.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "EHXFORMS.COM",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "identity.nba.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "bqtest.decisionpoint3.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "bqtestui.decisionpoint3.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "demo.decisionpoint3.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "https://*.walletinsights.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Omise",
-   "handle": "omise",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Weblate",
-   "handle": "weblate",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Brave Software",
-   "handle": "brave",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Airbnb",
-   "handle": "airbnb",
-   "asset": "com.luxuryretreats.ios",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Webnode",
-   "handle": "combell/webnode",
+   "program": "Uphold",
+   "handle": "Uphold/upholdcom",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
+   "date": "2026-12-09T20:52:20.839392+00:00",
    "type": "new_program",
+   "platform": "intigriti",
+   "program": "WP Engine Bug Bounty",
+   "handle": "wpengine/wpenginebugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T20:52:20.839392+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Fing Bug Bounty Program",
+   "handle": "lansweeper/fing",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T20:52:20.839392+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "NVIDIA Public Bug Bounty",
+   "handle": "nvidia/nvidiapublicbugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T20:52:20.839392+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Kinepolis Group",
+   "handle": "kinepolis/website",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T20:34:54+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "SBB - Swiss Federal Railways",
+   "handle": "sbb/sbbglobal",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T13:11:19+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "TrueLayer",
    "handle": "truelayer/truelayer",
@@ -146,13 +119,108 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-08T18:17:56.713273+00:00",
-   "type": "new_program",
+   "date": "2026-12-09T12:41:02+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
-   "program": "Allegro",
-   "handle": "allegro/allegrobugbounty",
+   "program": "Storebrand Responsible Disclosure",
+   "handle": "spp-storebrand/storebrand-rd",
    "asset": null,
    "asset_type": null
+  },
+  {
+   "date": "2026-12-09T11:26:12+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Personio",
+   "handle": "personio/personio",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T11:03:02+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Mobile Vikings",
+   "handle": "mv/mobilevikings",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T10:48:34+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Social Deal",
+   "handle": "socialdeal/socialdeal",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T10:21:15.393000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Superbet",
+   "handle": "superbet",
+   "asset": "*.napoleongames.ro",
+   "asset_type": "WILDCARD",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-09T10:12:22+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Randstad",
+   "handle": "randstad/randstad",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-09T03:11:26+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Hex Vulnerability Disclosure Program",
+   "handle": "hex/hex",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-08T20:35:36.146000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Visa",
+   "handle": "visa",
+   "asset": "virpcm.visaonline.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-08T20:35:28.731000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Visa",
+   "handle": "visa",
+   "asset": "indiairf.visaonline.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-08T20:35:23.146000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Visa",
+   "handle": "visa",
+   "asset": "feeschedule.visaonline.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-08T20:35:17.953000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Visa",
+   "handle": "visa",
+   "asset": "atmlocatoradmin.visaonline.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
    "date": "2026-12-08T18:15:20.695000+00:00",
@@ -375,24 +443,6 @@
    "bounty": false
   },
   {
-   "date": "2026-12-08T18:14:46+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Mobile Vikings",
-   "handle": "mv/mobilevikings",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T16:50:43+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Altera",
-   "handle": "altera/altera",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-12-08T16:33:37.348000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -411,24 +461,6 @@
    "asset": "SimonsVoss Locking System Management",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": false
-  },
-  {
-   "date": "2026-12-08T15:09:15+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Hex Vulnerability Disclosure Program",
-   "handle": "hex/hex",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-08T12:05:09+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Aikido Security: Bug Bounty Program",
-   "handle": "aikido/aikido",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-08T04:19:42.923000+00:00",
@@ -639,24 +671,6 @@
    "asset": "https://github.com/circlefin/stablecoin-canton",
    "asset_type": "SMART_CONTRACT",
    "bounty": true
-  },
-  {
-   "date": "2026-12-07T08:10:38+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Red Bull",
-   "handle": "redbull/redbull",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-07T07:49:56+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "PDQ bug bounty program",
-   "handle": "pdq/pdqcomprivate",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-03T15:34:03.343000+00:00",
@@ -3867,15 +3881,6 @@
    "asset": "php-rce.cloudflare.app",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-10-25T16:14:26+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "The Telegraph VDP",
-   "handle": "axelspringerse/thetelegraphvdp",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-10-24T16:33:52.346000+00:00",
